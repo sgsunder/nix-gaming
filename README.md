@@ -24,7 +24,6 @@ Tuned for AMD GPUs. Requires x86_64-linux and home-manager as a NixOS module.
 |---|---|---|
 | `my.gaming.user` | required | User that plays games |
 | `my.gaming.directory` | `/games` | Libraries and emulator state. Steam and emulator configs are symlinked here |
-| `my.gaming.ds5dongle.package` | bundled firmware | Set to `null` to omit `flash-ds5dongle` |
 | `my.gaming.polaris.srcHash` | pinned | Override if you override the `polaris` input |
 | `my.monitor-resolution.{width,height}` | `null` | Primary monitor |
 

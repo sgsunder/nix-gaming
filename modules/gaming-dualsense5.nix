@@ -9,14 +9,13 @@
     lib,
     ...
   }: let
-    cfg = config.my.gaming.ds5dongle;
     # Flashes the DS5Dongle firmware onto a Pico 2 W that is in BOOTSEL mode.
     flash-ds5dongle =
       pkgs.writeShellApplication {
         name = "flash-ds5dongle";
         runtimeInputs = with pkgs; [coreutils util-linux];
         text = ''
-          firmware="${cfg.package}/ds5dongle.uf2"
+          firmware="${pkgs.callPackage ../pkgs/ds5dongle {}}/ds5dongle.uf2"
 
           mountpoint="$(findmnt -nro TARGET -S LABEL=RP2350 | head -n1 || true)"
           if [ -z "$mountpoint" ]; then
@@ -38,15 +37,8 @@
       }
       // {custom = true;};
   in {
-    options.my.gaming.ds5dongle.package = lib.mkOption {
-      type = lib.types.nullOr lib.types.package;
-      default = pkgs.callPackage ../pkgs/ds5dongle {};
-      defaultText = lib.literalExpression "pkgs.callPackage ./pkgs/ds5dongle {}";
-      description = "DS5Dongle firmware, null to omit the flashing script";
-    };
-
     config = {
-      environment.systemPackages = lib.optional (cfg.package != null) flash-ds5dongle;
+      environment.systemPackages = [flash-ds5dongle];
 
       # Grant local user uaccess to the DualSense HID node so the config tool can talk to the dongle without root.
       # Sony VID 0x054c, DualSense 0x0ce6, DualSense Edge 0x0df2.
