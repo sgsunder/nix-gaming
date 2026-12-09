@@ -1,0 +1,204 @@
+{
+  "nodes": {
+    "flake-compat": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1767039857,
+        "narHash": "sha256-vNpUSpF5Nuw8xvDLj2KCwwksIbjua2LZCqhV1LNRDns=",
+        "owner": "NixOS",
+        "repo": "flake-compat",
+        "rev": "5edf11c44bc78a0d334f6334cdaf7d60d732daab",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "repo": "flake-compat",
+        "type": "github"
+      }
+    },
+    "flake-parts": {
+      "inputs": {
+        "nixpkgs-lib": "nixpkgs-lib"
+      },
+      "locked": {
+        "lastModified": 1796169493,
+        "narHash": "sha256-Ljl9I/IJyDOIfWQtXod8f81JnDgc4HoveQrobekrtX4=",
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "rev": "63bf28d1422cb81de4e64a29cb4c7b92ca5d97fc",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "type": "github"
+      }
+    },
+    "git-hooks": {
+      "inputs": {
+        "flake-compat": [
+          "nix-gaming",
+          "flake-compat"
+        ],
+        "nixpkgs": [
+          "nix-gaming",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1795742716,
+        "narHash": "sha256-ddfB/7u6gJk6VjxNOZit/MZssPhnFzC8BI5lfp6TuIk=",
+        "owner": "cachix",
+        "repo": "git-hooks.nix",
+        "rev": "26f3f17f0d64137a569aa30ad953a59ab6662be2",
+        "type": "github"
+      },
+      "original": {
+        "owner": "cachix",
+        "repo": "git-hooks.nix",
+        "type": "github"
+      }
+    },
+    "import-tree": {
+      "locked": {
+        "lastModified": 1788467110,
+        "narHash": "sha256-ljEMTXP/rH0tOvDzc9gzwww6KcHRPRnEHzd9lK48V7s=",
+        "owner": "vic",
+        "repo": "import-tree",
+        "rev": "eb1b52eaecc57f7c136d07ae8a93e724dfecac46",
+        "type": "github"
+      },
+      "original": {
+        "owner": "vic",
+        "repo": "import-tree",
+        "type": "github"
+      }
+    },
+    "nix-gaming": {
+      "inputs": {
+        "flake-compat": "flake-compat",
+        "flake-parts": [
+          "flake-parts"
+        ],
+        "git-hooks": "git-hooks",
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796295731,
+        "narHash": "sha256-OEdNEl/kVqgCHukO7X9Z85rxMQHhWbiTuV8MybxsOks=",
+        "owner": "fufexan",
+        "repo": "nix-gaming",
+        "rev": "ff2d842f07af7859b341c60a02747639c5b499f4",
+        "type": "github"
+      },
+      "original": {
+        "owner": "fufexan",
+        "repo": "nix-gaming",
+        "type": "github"
+      }
+    },
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1796087880,
+        "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs-lib": {
+      "locked": {
+        "lastModified": 1795928076,
+        "narHash": "sha256-2/n+aJ69nHqhMh3//zNOzohEu5bI29vtIhtXQ6Cns3M=",
+        "owner": "nix-community",
+        "repo": "nixpkgs.lib",
+        "rev": "052e13f3a0d2defdd6ac5024c21fc127d1da09ee",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-community",
+        "repo": "nixpkgs.lib",
+        "type": "github"
+      }
+    },
+    "polaris": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1791071243,
+        "narHash": "sha256-0k3QmGTffkA6k8LS3+AM1Idl/gdH8VKYg0l6avn5iIs=",
+        "owner": "papi-ux",
+        "repo": "polaris",
+        "rev": "33009f2117bd46a4204f3202bdb9d0b4e5ae54f3",
+        "type": "github"
+      },
+      "original": {
+        "owner": "papi-ux",
+        "ref": "v1.4.14-beta.1",
+        "repo": "polaris",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "flake-parts": "flake-parts",
+        "import-tree": "import-tree",
+        "nix-gaming": "nix-gaming",
+        "nixpkgs": "nixpkgs",
+        "polaris": "polaris",
+        "volt-gui": "volt-gui"
+      }
+    },
+    "volt-gui": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ],
+        "volt-src": "volt-src"
+      },
+      "locked": {
+        "lastModified": 1790358799,
+        "narHash": "sha256-RFhtiEdlozecF8+tJWUHhqu9xZLpuUnS/Stf9Y1ZcL0=",
+        "owner": "keygenesis",
+        "repo": "volt-gui-nix",
+        "rev": "e165f3b522f5b5963aafa16ee7fe329ac2e7f644",
+        "type": "github"
+      },
+      "original": {
+        "owner": "keygenesis",
+        "repo": "volt-gui-nix",
+        "type": "github"
+      }
+    },
+    "volt-src": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1790052028,
+        "narHash": "sha256-shtJ4489PlFJo15qd2nwFfuG0lFa9TdWTbFmddkCnoo=",
+        "owner": "pythonlover02",
+        "repo": "volt-gui",
+        "rev": "d2ca878472dded58ea169340e2f83885f397c9a1",
+        "type": "github"
+      },
+      "original": {
+        "owner": "pythonlover02",
+        "repo": "volt-gui",
+        "type": "github"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
